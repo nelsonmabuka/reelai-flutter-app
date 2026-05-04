@@ -1,21 +1,20 @@
-<<<<<<< HEAD
-# ai_video_social
+# ReelAI — AI-Verified Short Video Social Platform
 
-A new Flutter project.
+A Flutter mobile application that uses the Hive Vision-Language Model API 
+to verify and exclusively allow AI-generated video content.
 
-## Getting Started
+## Features
+- AI content verification before upload
+- TikTok-style vertical video feed
+- Firebase Authentication
+- Cloudinary video hosting
+- Firestore metadata storage
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter / Dart
+- Firebase Auth + Firestore
+- Cloudinary
+- Hive VLM API
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# reelai-flutter-app
-AI-Verified Social Media Platform for AI-Generated Short Videos
->>>>>>> b6c527e10e66911908da9ee16f742236dd2f75fa
+## Developer
+Nelson Mabuka
