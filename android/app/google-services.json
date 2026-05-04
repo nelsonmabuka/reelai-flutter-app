@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236905985035",
+    "project_id": "ai-video-social",
+    "storage_bucket": "ai-video-social.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236905985035:android:beafb0bb63ee10d49cc30e",
+        "android_client_info": {
+          "package_name": "com.example.ai_video_social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgDdeEm0aSWeom7u1vSFpp2rYQenwjUMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
